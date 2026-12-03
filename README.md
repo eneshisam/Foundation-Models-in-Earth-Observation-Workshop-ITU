@@ -5,8 +5,8 @@ Hands-on notebooks from the **Foundation Models in Earth Observation** workshop
 
 The workshop shows two ways of using a pre-trained geospatial foundation model, on two different tasks:
 
-| | Notebook | Foundation model | Task | Open |
-|---|---|---|---|---|
+| | Notebook | Foundation model | Task |
+|---|---|---|---|
 | 1 | **Crop parcel classification** | AlphaEarth Foundations: annual satellite embeddings | Classify crop types per field parcel with a Random Forest
 | 2 | **Earthquake damage in Türkiye** | Changen2 (ChangeStar, ViT-B) | Map building damage from before/after images, zero-shot and fine-tuned 
 
