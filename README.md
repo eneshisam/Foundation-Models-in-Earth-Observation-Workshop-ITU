@@ -23,7 +23,6 @@ using these models.
 ├── AlphaEarth_Crop_Parcel_Classification.ipynb
 ├── Changen2_Turkiye_Earthquake_Foundation_Models_in_Earth_Observation_Workshop.ipynb
 ├── my_parcels.geojson                      # labelled crop parcels used in notebook 1
-├── AlphaEarth_Embeddings_Intro.pptx        # introductory slides (optional)
 ├── LICENSE
 └── README.md
 ```
