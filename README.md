@@ -7,8 +7,8 @@ The workshop shows two ways of using a pre-trained geospatial foundation model, 
 
 | | Notebook | Foundation model | Task | Open |
 |---|---|---|---|---|
-| 1 | **Crop parcel classification** | AlphaEarth Foundations: annual satellite embeddings | Classify crop types per field parcel with a Random Forest | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-USERNAME/YOUR-REPO/blob/main/AlphaEarth_Crop_Parcel_Classification.ipynb) |
-| 2 | **Earthquake damage in Türkiye** | Changen2 (ChangeStar, ViT-B) | Map building damage from before/after images, zero-shot and fine-tuned | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-USERNAME/YOUR-REPO/blob/main/Changen2_Turkiye_Earthquake_Foundation_Models_in_Earth_Observation_Workshop.ipynb) |
+| 1 | **Crop parcel classification** | AlphaEarth Foundations: annual satellite embeddings | Classify crop types per field parcel with a Random Forest
+| 2 | **Earthquake damage in Türkiye** | Changen2 (ChangeStar, ViT-B) | Map building damage from before/after images, zero-shot and fine-tuned 
 
 **The idea behind the pairing.** In notebook 1 the foundation model produces *features* (embeddings) and you train a small, classical
 classifier on top. In notebook 2 the foundation model is a full change detector that you first use *as it is* (zero-shot)
