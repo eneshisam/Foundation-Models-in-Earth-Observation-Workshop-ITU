@@ -1,1 +1,0 @@
-# Foundation-Models-in-Earth-Observation-Workshop-ITU
